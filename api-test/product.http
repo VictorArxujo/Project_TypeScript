@@ -1,0 +1,39 @@
+
+GET http://localhost:8000/products
+
+###
+POST http://localhost:8000/products/create
+Content-Type: application/json
+
+{
+  "name": "Produto 1",
+  "price": 19.99
+}
+
+###
+POST http://localhost:8000/products/create
+Content-Type: application/json
+
+{
+  "name": "Produto 2",
+  "price": 5.99
+}
+
+###
+POST http://localhost:8000/products/eacf4c0a-d802-4791-9340-e29e4e0a028f/buy
+Content-Type: application/json
+
+{
+  "amount": 2
+}
+
+###
+POST http://localhost:8000/products/eacf4c0a-d802-4791-9340-e29e4e0a028f/sell
+Content-Type: application/json
+
+{
+  "amount": 1
+}
+
+###
+GET http://localhost:8000/products
